@@ -1,14 +1,14 @@
 <div align="center">
 
-<img src="assets/banner.jpg" alt="噜噜的小站" width="100%" />
+<img src="assets/misaka.gif" alt="御坂美琴" width="360" />
 
 # 你好，我是 Su 👋
 
 **Java 开发者 · AI 短剧创作者 · 副业探索中**
 
-经常笑一笑，生活没烦恼。🍊
+⚡ 御坂美琴 · 电光火石，代码也要快。
 
-[![博客](https://img.shields.io/badge/博客-噜噜的小站-FF8C42?style=for-the-badge&logo=hexo&logoColor=white)](https://gukeyang.github.io)
+[![博客](https://img.shields.io/badge/博客-噜噜的小站-00A8E8?style=for-the-badge&logo=hexo&logoColor=white)](https://gukeyang.github.io)
 [![GitHub](https://img.shields.io/badge/GitHub-gukeyang-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gukeyang)
 
 </div>
@@ -21,7 +21,7 @@
 - 🎬 用 AI 做短剧和视频：真人版改编、科普系列、抖音内容，追求还原和成片质量
 - 🛠️ 喜欢把想法做成能用的产品：信息看板、搜题解题、网页游戏、个人博客
 - 🌱 正在探索技术 + AI 内容的副业路径，先找用户痛点，再做东西
-- 🧡 我的 AI 助手叫**噜噜**，一只头顶橘子的黄色水豚
+- ⚡ 喜欢御坂美琴，写代码追求电光火石的速度
 
 ## 技能
 
@@ -53,8 +53,8 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=gukeyang&show_icons=true&theme=default&hide_border=true&title_color=FF8C42&icon_color=FF8C42" alt="GitHub Stats" height="160" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gukeyang&layout=compact&hide_border=true&title_color=FF8C42" alt="Top Languages" height="160" />
+<img src="https://github-readme-stats.vercel.app/api?username=gukeyang&show_icons=true&theme=default&hide_border=true&title_color=00A8E8&icon_color=00A8E8" alt="GitHub Stats" height="160" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gukeyang&layout=compact&hide_border=true&title_color=00A8E8" alt="Top Languages" height="160" />
 
 </div>
 
@@ -62,8 +62,8 @@
 
 <div align="center">
 
-<img src="assets/lulu.jpg" alt="噜噜" width="96" style="border-radius: 50%;" />
+<img src="assets/misaka.gif" alt="御坂美琴" width="120" />
 
-*噜噜陪我一起写代码、做视频、找副业。*
+*⚡ Only my railgun can shoot it. 陪我写代码、做视频、找副业。*
 
 </div>
